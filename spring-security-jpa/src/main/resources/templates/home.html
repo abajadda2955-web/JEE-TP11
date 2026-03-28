@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; text-align: center; margin-top: 50px; }
+        a { display: inline-block; margin: 10px; padding: 10px 20px; background: #1e3c72; color: white; text-decoration: none; border-radius: 6px; }
+        .logout { background: #dc3545; }
+    </style>
+</head>
+<body>
+<h2>🎉 Bienvenue dans l'application</h2>
+<p>Connexion réussie avec la base de données !</p>
+
+<a th:href="@{/user/dashboard}">📊 Espace Utilisateur</a>
+<a th:href="@{/admin/dashboard}">⚙️ Espace Administrateur</a>
+
+<br><br>
+<a th:href="@{/logout}" class="logout">🚪 Se déconnecter</a>
+</body>
+</html>
